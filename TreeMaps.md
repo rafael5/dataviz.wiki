@@ -19,4 +19,10 @@ __Rationale__
 #### Examples
 * https://oec.world/en/profile/country/usa
 * http://bl.ocks.org/ganeshv/6a8e9ada3ab7f2d88022
+* https://bl.ocks.org/ganezasan/52fced34d2182483995f0ca3960fe228
+
+* https://github.com/d3/d3-hierarchy
+* https://www.d3-graph-gallery.com/graph/treemap_json.html
+* https://d3plus.org/?path=/story/advanced-treemap--small-data-threshold&args=colorScalePadding:false
+
 
